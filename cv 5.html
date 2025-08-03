@@ -1,0 +1,922 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head><meta charset="UTF-8">
+        </a>
+    </div>
+</section>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CV Energia Solar</title>
+    <!-- Adiciona o script do Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        // Configuração do Tailwind para usar a fonte Inter e outros utilitários
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Estilo para a fonte Inter */
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap');
+    </style>
+</head>
+<body class="font-sans bg-gray-100 text-gray-800">
+
+    <!-- Seção do Banner -->
+    <section id="banner" class="relative h-screen flex items-center justify-center text-center text-white p-5 bg-cover bg-center" style="background-image: url('file:///C:/Users/Administrador/Documents/cv%20energia%20solar%20test/imagem.png');">
+        <!-- Overlay escuro para melhorar a legibilidade -->
+        <div class="absolute inset-0 bg-black opacity-50"></div>
+        
+        <!-- Conteúdo do Banner -->
+        <div class="relative z-10 p-4 max-w-4xl mx-auto">
+            <h1 class="text-4xl sm:text-5xl md:text-6xl font-bold mb-4 leading-tight">
+                Energia Solar para um Futuro Mais Sustentável
+            </h1>
+            <p class="text-lg sm:text-xl mb-8">
+                Descubra a economia, a sustentabilidade e a inovação que a energia solar pode trazer para sua casa ou empresa.
+            </p>
+            <a href="#simulador" class="bg-yellow-500 hover:bg-yellow-600 text-gray-900 font-bold py-3 px-8 rounded-full shadow-lg transition duration-300 transform hover:scale-105">
+                Saiba Mais
+            </a>
+        </div>
+    </section>
+
+    <!-- Seção Principal -->
+    <main class="container mx-auto p-8">
+        </p>
+    </main>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CV ENERGIA SOLAR - Economia e Sustentabilidade para Você</title>
+    <!-- Favicon - Substitua pelo seu ícone, ex: <link rel="icon" href="images/favicon.ico" type="image/x-icon"> -->
+    <link rel="icon" href="favicon.ico" type="image/x-icon"> 
+    
+    <!-- Ícones de redes sociais (Font Awesome) - Recomendado usar para os ícones reais -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+
+    <style>
+        /* --- CSS DO SITE CV ENERGIA SOLAR --- */
+        /* Cores Definidas */
+        :root {
+            --cor-fundo-principal: #202020; /* Preto puxado para o cinza bem escuro */
+            --cor-fundo-secao: #282828; /* Um cinza um pouco mais claro para seções */
+            --cor-destaque-amarelo: #FFD700; /* Amarelo chamativo (Goldenrod) */
+            --cor-texto-claro: #F0F0F0; /* Branco/Cinza Claro para textos */
+            --cor-texto-secundario: #BBBBBB; /* Cinza médio para textos informativos */
+            --cor-borda: #444444; /* Borda sutil para elementos */
+        }
+
+        /* Reset Básico e Estilos Gerais */
+        body {
+            font-family: 'Arial', sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: var(--cor-fundo-principal);
+            color: var(--cor-texto-claro);
+            line-height: 1.6;
+            scroll-behavior: smooth; /* Rolagem suave para âncoras */
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        /* --- Cabeçalho (Header) --- */
+        header {
+            background-color: var(--cor-fundo-secao);
+            padding: 15px 0;
+            border-bottom: 3px solid var(--cor-destaque-amarelo);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap; /* Permite que os itens quebrem a linha em telas menores */
+            /* CORREÇÃO: Removido 'position: sticky' para que o cabeçalho não acompanhe a rolagem */
+            /* position: sticky; */ 
+            /* top: 0; */
+            /* z-index: 1000; */ 
+        }
+
+        header .logo {
+            padding-left: 20px;
+        }
+
+        header .logo img {
+            max-width: 180px; /* Ajuste o tamanho da sua logo aqui */
+            height: auto;
+            display: block; /* Remove espaço extra abaixo da imagem */
+        }
+        header .logo a { /* Garante que a área clicável da logo não tenha sublinhado */
+            text-decoration: none;
+        }
+
+        .main-nav {
+            margin-right: 20px;
+        }
+
+        .main-nav ul {
+            list-style: none;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            flex-wrap: wrap; /* Permite que os itens quebrem a linha */
+            justify-content: center; /* Centraliza a navegação em telas menores */
+        }
+
+        .main-nav ul li {
+            margin: 0 15px;
+        }
+
+        .main-nav ul li a {
+            color: var(--cor-texto-claro);
+            text-decoration: none;
+            font-weight: bold;
+            padding: 5px 0;
+            transition: color 0.3s ease, border-bottom 0.3s ease;
+            border-bottom: 2px solid transparent;
+        }
+
+        .main-nav ul li a:hover {
+            color: var(--cor-destaque-amarelo);
+            border-bottom: 2px solid var(--cor-destaque-amarelo);
+        }
+
+        .contact-icons {
+            margin-right: 20px;
+        }
+
+        .contact-icons a {
+            color: var(--cor-destaque-amarelo);
+            font-size: 24px;
+            margin-left: 15px;
+            transition: color 0.3s ease;
+            text-decoration: none;
+        }
+
+        .contact-icons a:hover {
+            color: #FFFF66; /* Um amarelo um pouco mais claro no hover */
+        }
+
+        /* --- Seção Hero / Simulador --- */
+        .hero-section {
+            text-align: center;
+            padding: 80px 20px;
+            background-color: var(--cor-fundo-principal);
+        }
+
+        .hero-section h1 {
+            font-size: 3.2em;
+            color: var(--cor-destaque-amarelo);
+            margin-bottom: 15px;
+            line-height: 1.2;
+        }
+
+        .hero-section p {
+            font-size: 1.4em;
+            color: var(--cor-texto-claro);
+            margin-bottom: 40px;
+            max-width: 800px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .simulator-box {
+            background-color: var(--cor-fundo-secao);
+            padding: 40px;
+            border-radius: 10px;
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.5);
+            max-width: 650px;
+            margin: 0 auto;
+            text-align: left;
+            border: 1px solid var(--cor-borda);
+        }
+
+        .simulator-box label {
+            display: block;
+            margin-bottom: 10px;
+            font-weight: bold;
+            color: var(--cor-texto-claro);
+            font-size: 1.1em;
+        }
+
+        .simulator-box input[type="number"],
+        .simulator-box input[type="text"] {
+            width: calc(100% - 24px); /* Subtrai padding e borda */
+            padding: 14px 12px;
+            margin-bottom: 25px;
+            border: 1px solid var(--cor-borda);
+            border-radius: 6px;
+            background-color: #383838;
+            color: var(--cor-texto-claro);
+            font-size: 1.1em;
+            box-sizing: border-box; /* Inclui padding e borda na largura */
+        }
+
+        .simulator-box input::placeholder {
+            color: var(--cor-texto-secundario);
+        }
+
+        .simulator-message {
+            color: #FF6347; /* Tomato red for error messages */
+            font-weight: bold;
+            margin-bottom: 15px;
+            text-align: center;
+            display: none; /* Hidden by default */
+        }
+
+        .simulator-box .info-text {
+            font-size: 0.9em;
+            color: var(--cor-texto-secundario);
+            margin-top: -18px;
+            margin-bottom: 25px;
+            display: block;
+        }
+
+        .simulator-box button {
+            background-color: var(--cor-destaque-amarelo);
+            color: var(--cor-fundo-principal); /* Texto escuro sobre o amarelo */
+            padding: 16px 35px;
+            border: none;
+            border-radius: 6px;
+            font-size: 1.3em;
+            font-weight: bold;
+            cursor: pointer;
+            width: 100%;
+            transition: background-color 0.3s ease, transform 0.2s ease;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+        }
+
+        .simulator-box button:hover {
+            background-color: #FFEB3B; /* Um amarelo um pouco mais claro no hover */
+            transform: translateY(-2px);
+        }
+
+        .result-section {
+            margin-top: 35px;
+            padding: 25px;
+            background-color: #3a3a3a;
+            border-radius: 8px;
+            display: none; /* Escondido por padrão, JavaScript o mostrará */
+            color: var(--cor-texto-claro);
+            font-size: 1.1em;
+            border: 1px solid var(--cor-borda);
+        }
+
+        .result-section h3 {
+            color: var(--cor-destaque-amarelo);
+            margin-bottom: 20px;
+            font-size: 1.6em;
+            text-align: center;
+        }
+
+        .result-section p {
+            margin-bottom: 12px;
+            font-size: 1.0em;
+        }
+
+        .result-section strong {
+            color: var(--cor-destaque-amarelo);
+        }
+
+        /* --- Seções de Conteúdo Genéricas --- */
+        .content-section {
+            padding: 60px 20px;
+            background-color: var(--cor-fundo-secao);
+            margin-bottom: 40px; /* Espaçamento entre as seções */
+            border-bottom: 1px solid var(--cor-borda);
+        }
+
+        .content-section:nth-of-type(odd) { /* Fundo alternado para algumas seções */
+            background-color: var(--cor-fundo-principal);
+        }
+
+        .content-section h2 {
+            font-size: 2.5em;
+            color: var(--cor-destaque-amarelo);
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        .content-section h3 {
+            font-size: 1.8em;
+            color: var(--cor-destaque-amarelo);
+            margin-top: 30px;
+            margin-bottom: 15px;
+        }
+
+        .content-section p {
+            font-size: 1.1em;
+            line-height: 1.8;
+            margin-bottom: 20px;
+        }
+
+        .content-grid {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 30px;
+            margin-top: 30px;
+        }
+
+        .grid-item {
+            background-color: var(--cor-fundo-principal);
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+            flex: 1 1 calc(33% - 40px); /* 3 itens por linha */
+            min-width: 280px; /* Mínimo para não ficar muito estreito */
+            text-align: center;
+            border: 1px solid var(--cor-borda);
+        }
+
+        .grid-item h3 {
+            font-size: 1.4em;
+            margin-top: 0;
+            margin-bottom: 15px;
+            color: var(--cor-destaque-amarelo);
+        }
+
+        .grid-item p {
+            font-size: 1em;
+            color: var(--cor-texto-secundario);
+        }
+
+        /* Seção FAQ */
+        .faq-item {
+            background-color: var(--cor-fundo-secao);
+            border: 1px solid var(--cor-borda);
+            border-radius: 8px;
+            margin-bottom: 15px;
+            overflow: hidden; /* Garante que o conteúdo não vaze */
+        }
+
+        .faq-question {
+            padding: 18px 25px;
+            background-color: #383838;
+            color: var(--cor-destaque-amarelo);
+            font-weight: bold;
+            font-size: 1.2em;
+            cursor: pointer;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .faq-question:hover {
+            background-color: #404040;
+        }
+
+        .faq-answer {
+            padding: 0 25px;
+            max-height: 0; /* Começa escondido */
+            overflow: hidden;
+            transition: max-height 0.4s ease-out, padding 0.4s ease-out; /* Transição para abrir/fechar */
+            color: var(--cor-texto-claro);
+            background-color: var(--cor-fundo-secao);
+        }
+
+        .faq-answer p {
+            padding-bottom: 18px; /* Padding quando aberto */
+            padding-top: 0;
+            margin: 0;
+        }
+
+        .faq-question .arrow {
+            transition: transform 0.3s ease;
+        }
+
+        .faq-question.active .arrow {
+            transform: rotate(180deg);
+        }
+
+        .faq-question.active + .faq-answer {
+            max-height: 200px; /* Ajuste conforme necessário para o conteúdo */
+            /* Isso é uma estimativa, para um conteúdo dinâmico é melhor usar JS para calcular a altura real */
+            padding-top: 18px;
+        }
+
+
+        /* Formulário de Contato (Exemplo Simples) */
+        .contact-form-box {
+            background-color: var(--cor-fundo-secao);
+            padding: 40px;
+            border-radius: 10px;
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.5);
+            max-width: 700px;
+            margin: 0 auto;
+            text-align: left;
+            border: 1px solid var(--cor-borda);
+        }
+
+        .contact-form-box label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: bold;
+            color: var(--cor-texto-claro);
+        }
+
+        .contact-form-box input[type="text"],
+        .contact-form-box input[type="email"],
+        .contact-form-box input[type="tel"],
+        .contact-form-box textarea {
+            width: calc(100% - 24px);
+            padding: 12px 10px;
+            margin-bottom: 20px;
+            border: 1px solid var(--cor-borda);
+            border-radius: 5px;
+            background-color: #383838;
+            color: var(--cor-texto-claro);
+            font-size: 1em;
+            box-sizing: border-box;
+        }
+
+        .contact-form-box textarea {
+            resize: vertical; /* Permite redimensionar verticalmente */
+            min-height: 100px;
+        }
+
+        /* Estilo para o botão de enviar do formulário, agora como um link */
+        .contact-form-box .submit-button-link button {
+            background-color: var(--cor-destaque-amarelo);
+            color: var(--cor-fundo-principal);
+            padding: 15px 30px;
+            border: none;
+            border-radius: 5px;
+            font-size: 1.2em;
+            font-weight: bold;
+            cursor: pointer;
+            width: auto; /* Botão não ocupa a largura total */
+            transition: background-color 0.3s ease, transform 0.2s ease;
+            display: block; /* Para o botão ocupar a largura total do link */
+            text-align: center; /* Centraliza o texto do botão */
+            margin: 0 auto; /* Centraliza o botão */
+        }
+
+        .contact-form-box .submit-button-link button:hover {
+            background-color: #FFEB3B;
+            transform: translateY(-2px);
+        }
+
+        /* --- Rodapé (Footer) --- */
+        footer {
+            background-color: var(--cor-fundo-secao);
+            color: var(--cor-texto-secundario);
+            text-align: center;
+            padding: 30px 20px;
+            margin-top: 40px;
+            border-top: 3px solid var(--cor-destaque-amarelo);
+            font-size: 0.95em;
+        }
+
+        footer .contact-info {
+            margin-top: 20px;
+            font-size: 1.1em;
+        }
+
+        footer .contact-info p {
+                margin: 5px 0;
+        }
+
+        footer .contact-info a {
+            color: var(--cor-destaque-amarelo);
+            text-decoration: none;
+            margin: 0 8px;
+            transition: color 0.3s ease;
+        }
+
+        footer .contact-info a:hover {
+            color: #FFFF66;
+        }
+
+        /* --- Responsividade Básica (Media Queries) --- */
+        @media (max-width: 768px) {
+            header {
+                flex-direction: column;
+                padding: 15px 0 10px 0;
+            }
+            .logo {
+                padding-left: 0; /* Remove padding lateral no mobile */
+                margin-bottom: 10px;
+            }
+            .main-nav {
+                margin: 10px 0;
+            }
+            .main-nav ul {
+                flex-direction: column;
+                align-items: center;
+            }
+            .main-nav ul li {
+                margin: 5px 0;
+            }
+            .contact-icons {
+                margin-right: 0;
+                margin-top: 10px;
+            }
+            .contact-icons a {
+                margin: 0 10px;
+            }
+
+            .hero-section h1 {
+                font-size: 2.2em;
+            }
+            .hero-section p {
+                font-size: 1.1em;
+            }
+            .simulator-box, .contact-form-box {
+                padding: 30px 20px;
+            }
+
+            .content-section h2 {
+                font-size: 2em;
+            }
+
+            .grid-item {
+                flex: 1 1 100%; /* Uma coluna em telas menores */
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <!-- SUA LOGO VAI AQUI! -->
+            <!-- 
+                1. Certifique-se de que o arquivo de sua logo (ex: cv-energia-solar-logo.png)
+                   está na pasta 'images/' (ou 'img/') no mesmo diretório do 'index.html'.
+                2. Ajuste o 'src' para o caminho correto do seu arquivo.
+                3. O 'alt' deve ser um texto descritivo.
+                4. O 'max-width' no CSS na seção <style> está controlando o tamanho da logo.
+                   Você pode ajustar o valor '180px' lá para redimensioná-la.
+            -->
+            <a href="#simulador"> <!-- Link da logo para a seção do simulador (ou #home para o topo) -->
+                <img src="images/cv-energia-solar-logo.png" alt="CV Energia Solar Logo">
+            </a>
+        </div>
+        <nav class="main-nav">
+            <ul>
+                <li><a href="#simulador">Simulador</a></li>
+                <li><a href="#como-funciona">Como Funciona</a></li>
+                <li><a href="#beneficios">Benefícios</a></li>
+                <li><a href="#quem-somos">Quem Somos</a></li>
+                <li><a href="#faq">FAQ</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+        </nav>
+        <div class="contact-icons">
+            <!-- Ícone do WhatsApp -->
+            <a href="https://wa.me/5511953304603" target="_blank" title="WhatsApp CV Energia Solar">
+                <i class="fab fa-whatsapp"></i> 
+            </a>
+            <!-- Ícone do Instagram -->
+            <a href="https://www.instagram.com/cvenergiasolar/" target="_blank" title="Instagram CV Energia Solar">
+                <i class="fab fa-instagram"></i>
+            </a>
+            <!-- Ícone do Email -->
+            <a href="mailto:energiasolarcv@gmail.com" title="Email CV Energia Solar">
+                <i class="fas fa-envelope"></i>
+            </a>
+        </div>
+    </header>
+
+    <main>
+        <!-- Seção Hero e Simulador -->
+        <section id="simulador" class="hero-section">
+            <div class="container">
+                <h1>Transforme Sua Conta de Luz em Energia Limpa!</h1>
+                <p>Simule agora sua economia e descubra o potencial da energia solar para sua casa ou empresa.</p>
+
+                <div class="simulator-box">
+                    <label for="contaLuz">1. Qual o valor médio da sua conta de luz (últimos 12 meses)?</label>
+                    <input type="number" id="contaLuz" placeholder="Ex: 500.00" min="0" step="any">
+
+                    <label for="cep">2. Informe o CEP da sua instalação:</label>
+                    <input type="text" id="cep" placeholder="Ex: 01000-000" maxlength="9">
+                    <span class="info-text">Usamos seu CEP apenas para determinar a **irradiação solar média da sua região** e garantir um cálculo mais preciso do seu sistema.</span>
+
+                    <div id="simulatorMessage" class="simulator-message"></div> <!-- Nova div para mensagens de erro/validação -->
+
+                    <button onclick="simularProjeto()">Simular Meu Projeto</button>
+
+                    <div id="simulationResult" class="result-section">
+                        <h3>Resultados da Simulação:</h3>
+                        <p><strong>Consumo Mensal Estimado:</strong> <span id="consumoKwh">--</span> kWh</p>
+                        <p><strong>Potência do Sistema Necessária:</strong> <span id="potenciaKwp">--</span> kWp</p>
+                        <p><strong>Investimento Estimado:</strong> R$ <span id="investimentoEstimado">--</span></p>
+                        <p><strong>Economia Mensal Estimada:</strong> R$ <span id="economiaMensal">--</span></p>
+                        <p><strong>Tempo de Retorno do Investimento:</strong> <span id="tempoRetorno">--</span> anos</p>
+                        <p style="font-size: 0.9em; color: var(--cor-texto-secundario);">*Valores estimados. Para um orçamento preciso, agende uma visita técnica.</p>
+                        
+                        <!-- BOTÃO "Agende Sua Visita Grátis" AGORA ENCAMINHA PARA O WHATSAPP -->
+                        <a href="https://wa.me/5511953304603?text=Ol%C3%A1%2C%20gostaria%20de%20agendar%20uma%20visita%20gr%C3%A1tis%20para%20energia%20solar." target="_blank" class="whatsapp-button-link">
+                            <button style="margin-top: 20px;">Agende Sua Visita Grátis</button>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Seção Como Funciona -->
+        <section id="como-funciona" class="content-section">
+            <div class="container">
+                <h2>Como Funciona a Energia Solar?</h2>
+                <p style="text-align: center; max-width: 800px; margin: 0 auto 40px auto;">Entenda o processo simples e eficiente de como a luz do sol se transforma em energia elétrica para sua casa ou empresa.</p>
+
+                <div class="content-grid">
+                    <div class="grid-item">
+                        <h3>1. Captação da Luz Solar</h3>
+                        <p>Painéis solares fotovoltaicos, instalados em seu telhado ou área com boa insolação, captam a luz do sol e geram energia elétrica em Corrente Contínua (CC).</p>
+                    </div>
+                    <div class="grid-item">
+                        <h3>2. Conversão para Uso</h3>
+                        <p>Um equipamento chamado inversor transforma a energia CC em Corrente Alternada (CA), o tipo de energia utilizada por todos os aparelhos elétricos em sua propriedade.</p>
+                    </div>
+                    <div class="grid-item">
+                        <h3>3. Geração e Consumo</h3>
+                        <p>A energia gerada pelo sistema é primeiramente utilizada para suprir o consumo da sua propriedade, reduzindo imediatamente sua dependência da concessionária.</p>
+                    </div>
+                    <div class="grid-item">
+                        <h3>4. Créditos de Energia</h3>
+                        <p>Quando seu sistema gera mais energia do que você consome, o excedente é injetado na rede da distribuidora. Esse excedente se transforma em créditos de energia, que podem ser utilizados em até 60 meses.</p>
+                    </div>
+                    <div class="grid-item">
+                        <h3>5. Monitoramento e Economia</h3>
+                        <p>Seu sistema é monitorado, permitindo acompanhar a geração e o consumo. Com a energia solar, você pode reduzir sua conta de luz em até 95%, pagando apenas a taxa mínima da concessionária.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Seção Benefícios -->
+        <section id="beneficios" class="content-section">
+            <div class="container">
+                <h2>Os Benefícios de Investir em Energia Solar</h2>
+                <div class="content-grid">
+                    <div class="grid-item">
+                        <h3>Economia Imediata</h3>
+                        <p>Reduza sua conta de luz em até 95% desde o primeiro mês de instalação, sentindo o impacto positivo no seu orçamento.</p>
+                    </div>
+                    <div class="grid-item">
+                        <h3>Valorização do Imóvel</h3>
+                        <p>Propriedades com energia solar são mais valorizadas no mercado, oferecendo um excelente retorno sobre o investimento.</p>
+                    </div>
+                    <div class="grid-item">
+                        <h3>Sustentabilidade</h3>
+                        <p>Contribua para um futuro mais verde, utilizando uma fonte de energia limpa, renovável e abundante.</p>
+                    </div>
+                    <div class="grid-item">
+                        <h3>Retorno Rápido</h3>
+                        <p>O investimento em energia solar se paga em poucos anos, e o sistema continua gerando economia por décadas.</p>
+                    </div>
+                    <div class="grid-item">
+                        <h3>Independência Energética</h3>
+                        <p>Menor dependência das tarifas flutuantes das concessionárias e da inflação energética.</p>
+                    </div>
+                    <div class="grid-item">
+                        <h3>Manutenção Mínima</h3>
+                        <p>Sistemas solares são robustos e exigem pouca manutenção, garantindo tranquilidade por muitos anos.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Seção Quem Somos -->
+        <section id="quem-somos" class="content-section">
+            <div class="container">
+                <h2>Quem Somos Nós - CV ENERGIA SOLAR</h2>
+                <p>A CV ENERGIA SOLAR E INSTALAÇÕES ELÉTRICA LTDA nasceu com a missão de democratizar o acesso à energia limpa e econômica no Brasil. Somos uma empresa especializada em projetos, instalação e manutenção de sistemas fotovoltaicos residenciais, comerciais e industriais.</p>
+                <p>Com uma equipe de profissionais qualificados e experientes, utilizamos tecnologia de ponta para garantir soluções eficientes, seguras e personalizadas. Nosso compromisso é com a excelência no atendimento, a qualidade dos nossos serviços e a satisfação total dos nossos clientes.</p>
+                <p>Acreditamos no poder do sol para transformar vidas e negócios, proporcionando não apenas economia, mas também um futuro mais sustentável para todos. Faça parte dessa revolução energética com a CV ENERGIA SOLAR!</p>
+            </div>
+        </section>
+
+        <!-- Seção FAQ - Perguntas Frequentes -->
+        <section id="faq" class="content-section">
+            <div class="container">
+                <h2>Perguntas Frequentes</h2>
+                <div class="faq-list">
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            O que é energia solar fotovoltaica? <span class="arrow">&#9660;</span>
+                        </div>
+                        <div class="faq-answer">
+                            <p>É a geração de energia elétrica diretamente da luz do sol, utilizando painéis solares compostos por células fotovoltaicas. Essa energia pode ser usada para alimentar sua casa ou empresa e gerar créditos na conta de luz.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            Qual a vida útil de um sistema de energia solar? <span class="arrow">&#9660;</span>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Os painéis solares têm uma vida útil estimada em mais de 25 anos, com garantia de eficiência após esse período. O inversor, outro componente principal, geralmente tem garantia de 5 a 10 anos e pode ser substituído.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            Preciso de bateria para armazenar a energia? <span class="arrow">&#9660;</span>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Na maioria dos sistemas residenciais conectados à rede (on-grid), não é necessário o uso de baterias. O excedente de energia gerado é injetado na rede da concessionária e convertido em créditos que podem ser usados quando a geração é menor (à noite, por exemplo).</p>
+                        </div>
+                    </div>
+                     <div class="faq-item">
+                        <div class="faq-question">
+                            Quanto tempo leva a instalação? <span class="arrow">&#9660;</span>
+                        </div>
+                        <div class="faq-answer">
+                            <p>O tempo de instalação de um sistema residencial varia, mas geralmente leva de 2 a 5 dias. O processo completo, desde a visita inicial até a ativação pela concessionária, pode levar algumas semanas.</p>
+                        </div>
+                    </div>
+                     <div class="faq-item">
+                        <div class="faq-question">
+                            Como é feita a manutenção do sistema? <span class="arrow">&#9660;</span>
+                        </div>
+                        <div class="faq-answer">
+                            <p>A manutenção dos painéis é mínima, sendo recomendada a limpeza a cada 6 ou 12 meses para remover sujeira acumulada e garantir a máxima eficiência. Monitoramos o desempenho do sistema para garantir que tudo esteja funcionando corretamente.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Seção Contato -->
+        <section id="contato" class="content-section">
+            <div class="container">
+                <h2>Fale Conosco</h2>
+                <p style="text-align: center; max-width: 600px; margin: 0 auto 40px auto;">Tem dúvidas, precisa de um orçamento ou quer agendar uma visita? Entre em contato conosco. Estamos prontos para te ajudar!</p>
+
+                <div class="contact-form-box">
+                    <!-- O formulário agora tem um action vazio, e o botão é um link para WhatsApp -->
+                    <form action="#" method="POST"> 
+                        <label for="nome">Nome Completo:</label>
+                        <input type="text" id="nome" name="nome" required placeholder="Seu nome">
+
+                        <label for="email">E-mail:</label>
+                        <input type="email" id="email" name="email" required placeholder="seu.email@exemplo.com">
+
+                        <label for="telefone">Telefone (com DDD):</label>
+                        <input type="tel" id="telefone" name="telefone" required placeholder="(XX) XXXXX-XXXX">
+
+                        <label for="mensagem">Sua Mensagem / Dúvida:</label>
+                        <textarea id="mensagem" name="mensagem" rows="5" placeholder="Gostaria de agendar uma visita..."></textarea>
+
+                        <!-- BOTÃO "Enviar Mensagem" AGORA ENCAMINHA PARA O WHATSAPP -->
+                        <a href="https://wa.me/5511953304603?text=Ol%C3%A1%2C%20gostaria%20de%20agendar%20uma%20visita%20e%20tenho%20uma%20d%C3%BAvida." target="_blank" class="submit-button-link">
+                            <button type="button">Enviar Mensagem</button>
+                        </a>
+                    </form>
+                    <p style="text-align: center; margin-top: 30px; font-size: 1.1em; color: var(--cor-texto-secundario);">
+                        Ou entre em contato diretamente:
+                    </p>
+                    <p style="text-align: center; font-size: 1.2em; font-weight: bold;">
+                        Telefone: <a href="tel:+5511953304603" style="color: var(--cor-destaque-amarelo); text-decoration: none;">(11) 95330-4603</a><br>
+                        E-mail: <a href="mailto:energiasolarcv@gmail.com" style="color: var(--cor-destaque-amarelo); text-decoration: none;">energiasolarcv@gmail.com</a>
+                    </p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 CV ENERGIA SOLAR E INSTALAÇÕES ELÉTRICA LTDA. Todos os direitos reservados.</p>
+            <div class="contact-info">
+                <p>Telefone: <a href="tel:+5511953304603">(11) 95330-4603</a></p>
+                <p>E-mail: <a href="mailto:energiasolarcv@gmail.com">energiasolarcv@gmail.com</a></p>
+                <p>Siga-nos: 
+                    <a href="https://www.instagram.com/cvenergiasolar/" target="_blank">Instagram</a>
+                    <!-- Adicione outros links de redes sociais aqui se tiver -->
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // --- JAVASCRIPT DO SIMULADOR (Lógica Simplificada) ---
+        function simularProjeto() {
+            const simulatorMessage = document.getElementById('simulatorMessage');
+            simulatorMessage.style.display = 'none'; // Esconde mensagens anteriores
+
+            const contaLuzStr = document.getElementById('contaLuz').value;
+            const cep = document.getElementById('cep').value.replace(/\D/g, ''); // Remove não-dígitos do CEP
+
+            const contaLuz = parseFloat(contaLuzStr);
+
+            // --- VALORES DE EXEMPLO E LÓGICA SIMPLIFICADA PARA IRRADIAÇÃO ---
+            // Em um site REAL, o preço do kWh e a irradiação viriam de uma base de dados mais robusta
+            // ou de uma API que consulta o CEP e retorna dados específicos da região.
+            const precoKWh = 0.95; // Exemplo de preço do kWh (R$/kWh)
+            let irradicaoSolarMedia = 4.3; // Média para SP, por exemplo (horas de sol pleno/dia)
+
+            // Lógica SIMPLIFICADA para simular variação de irradiação por CEP
+            // ESTA É UMA SIMULAÇÃO BÁSICA E NÃO USARÁ DADOS REAIS DE IRRADIAÇÃO POR CEP.
+            // Para dados reais, você precisaria de uma API externa (ex: via CEP -> coordenadas -> API solar)
+            if (cep.length === 8) {
+                const prefixoCEP = parseInt(cep.substring(0, 2));
+                if (prefixoCEP >= 01 && prefixoCEP <= 09) { // SP Capital e Grande SP
+                    irradicaoSolarMedia = 4.0;
+                } else if (prefixoCEP >= 10 && prefixoCEP <= 19) { // Interior SP
+                    irradicaoSolarMedia = 4.5;
+                } else if (prefixoCEP >= 20 && prefixoCEP <= 29) { // RJ/ES
+                    irradicaoSolarMedia = 4.2;
+                } else if (prefixoCEP >= 30 && prefixoCEP <= 39) { // MG
+                    irradicaoSolarMedia = 4.8;
+                } else if (prefixoCEP >= 40 && prefixoCEP <= 48) { // BA
+                    irradicaoSolarMedia = 5.0;
+                } else if (prefixoCEP >= 50 && prefixoCEP <= 59) { // PE/NE
+                    irradicaoSolarMedia = 5.2;
+                } else if (prefixoCEP >= 60 && prefixoCEP <= 69) { // CE/Norte
+                    irradicaoSolarMedia = 5.1;
+                } else if (prefixoCEP >= 70 && prefixoCEP <= 76) { // DF/Centro-Oeste
+                    irradicaoSolarMedia = 5.0;
+                } else if (prefixoCEP >= 80 && prefixoCEP <= 89) { // PR/SC/RS
+                    irradicaoSolarMedia = 3.8;
+                }
+            }
+
+
+            const precoKwp = 3000; // Seu preço por kWp (R$/kWp)
+            const eficienciaSistema = 0.8; // Eficiência do sistema (perdas, etc. - 80%)
+            const taxaMinimaConcessionaria = 50; // Exemplo de custo mínimo que ainda se paga à concessionária
+
+            let consumoKwhMensal = 0;
+            let potenciaKwpNecessaria = 0;
+            let investimentoEstimado = 0;
+            let economiaMensal = 0;
+            let tempoRetornoAnos = 0;
+
+            if (isNaN(contaLuz) || contaLuz <= 0) {
+                simulatorMessage.textContent = "Por favor, digite um valor válido para a conta de luz.";
+                simulatorMessage.style.display = 'block';
+                document.getElementById('simulationResult').style.display = 'none'; // Esconde resultados se a entrada for inválida
+                return;
+            }
+            if (cep.length !== 8) {
+                simulatorMessage.textContent = "Por favor, digite um CEP válido (8 dígitos numéricos).";
+                simulatorMessage.style.display = 'block';
+                document.getElementById('simulationResult').style.display = 'none'; // Esconde resultados se a entrada for inválida
+                return;
+            }
+
+
+            consumoKwhMensal = contaLuz / precoKWh;
+            const consumoKwhDiario = consumoKwhMensal / 30; // Consumo médio por dia
+
+            // Cálculo da potência baseada no consumo diário e irradiação solar
+            // Potência (kWp) = (Consumo kWh/dia) / (Horas de sol pleno/dia * Eficiência do Sistema)
+            potenciaKwpNecessaria = consumoKwhDiario / (irradicaoSolarMedia * eficienciaSistema);
+            potenciaKwpNecessaria = Math.ceil(potenciaKwpNecessaria * 10) / 10; // Arredonda para 1 casa decimal para cima
+
+            investimentoEstimado = potenciaKwpNecessaria * precoKwp;
+            // Economia é o valor da conta - taxa mínima (se o sistema cobrir tudo)
+            economiaMensal = contaLuz - taxaMinimaConcessionaria; 
+            if (economiaMensal < 0) economiaMensal = 0; // Garante que a economia não seja negativa
+
+            // Payback (Investimento Total / Economia Anual)
+            const economiaAnual = economiaMensal * 12;
+            tempoRetornoAnos = investimentoEstimado / economiaAnual;
+            tempoRetornoAnos = Math.round(tempoRetornoAnos * 10) / 10; // Arredonda para 1 casa decimal
+
+            // Atualiza os resultados na tela
+            document.getElementById('consumoKwh').textContent = consumoKwhMensal.toFixed(0);
+            document.getElementById('potenciaKwp').textContent = potenciaKwpNecessaria.toFixed(1);
+            document.getElementById('investimentoEstimado').textContent = investimentoEstimado.toLocaleString('pt-BR', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+            document.getElementById('economiaMensal').textContent = economiaMensal.toLocaleString('pt-BR', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+            document.getElementById('tempoRetorno').textContent = tempoRetornoAnos.toFixed(1);
+
+            document.getElementById('simulationResult').style.display = 'block'; // Mostra os resultados
+        }
+
+        // --- JavaScript para o FAQ (Abre e Fecha) ---
+        document.addEventListener('DOMContentLoaded', function() {
+            const faqQuestions = document.querySelectorAll('.faq-question');
+            faqQuestions.forEach(question => {
+                question.addEventListener('click', () => {
+                    const answer = question.nextElementSibling;
+                    question.classList.toggle('active');
+                    if (question.classList.contains('active')) {
+                        answer.style.maxHeight = answer.scrollHeight + 'px'; // Ajusta a altura real do conteúdo
+                    } else {
+                        answer.style.maxHeight = '0';
+                    }
+                });
+            });
+
+            // Formatação do CEP
+            const cepInput = document.getElementById('cep');
+            cepInput.addEventListener('input', function (e) {
+                let value = e.target.value.replace(/\D/g, ''); // Remove tudo que não for dígito
+                if (value.length > 5) {
+                    value = value.substring(0, 5) + '-' + value.substring(5, 8);
+                }
+                e.target.value = value;
+            });
+        });
+    </script>
+</body>
+</html>
